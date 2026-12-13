@@ -31,6 +31,32 @@ struct StudyView: View {
                     .clipShape(RoundedRectangle(cornerRadius: 16))
                     .padding(.horizontal)
 
+                    // Original manga reader
+                    NavigationLink {
+                        MangaLibraryView()
+                    } label: {
+                        HStack(spacing: 12) {
+                            Image(systemName: "book.pages")
+                                .font(.title2)
+                                .foregroundStyle(Color.mediaTypeColor(.manga))
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Read Manga")
+                                    .font(.headline)
+                                Text("Original stories with readings, audio and questions")
+                                    .font(.footnote)
+                                    .foregroundStyle(.secondary)
+                            }
+                            Spacer()
+                            Image(systemName: "chevron.right")
+                                .foregroundStyle(.secondary)
+                        }
+                        .padding()
+                        .background(Color(.systemGray6))
+                        .clipShape(RoundedRectangle(cornerRadius: 12))
+                    }
+                    .buttonStyle(.plain)
+                    .padding(.horizontal)
+
                     // Session type picker
                     SessionTypePickerView(selectedType: $viewModel.selectedSessionType)
                         .padding(.horizontal)

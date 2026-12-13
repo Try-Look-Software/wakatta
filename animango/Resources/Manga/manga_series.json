@@ -1,0 +1,383 @@
+[
+ {
+  "id": "waikiki-oyaji",
+  "title": "ワイキキ・オヤジ伝説",
+  "titleReading": "わいきき・おやじでんせつ",
+  "englishTitle": "Legend of the Waikiki Dad",
+  "synopsis": "Ken, a clumsy 49-year-old surfer dad, swears he was once a legend of Waikiki. Nobody believes him… except one mysterious old shave-ice man.",
+  "episodes": [
+   {
+    "id": "waikiki-oyaji-1",
+    "number": 1,
+    "title": "伝説の男？",
+    "titleReading": "でんせつのおとこ？",
+    "englishTitle": "The Legendary Man?",
+    "panels": [
+     {
+      "id": "p1",
+      "image": "waikiki_ep1_panel1",
+      "lines": [
+       {
+        "id": "1a",
+        "speaker": "ナレーション",
+        "japanese": "ハワイ・ワイキキ。ある日曜日の朝…",
+        "segments": [
+         {
+          "text": "ハワイ・ワイキキ。ある"
+         },
+         {
+          "text": "日曜日",
+          "reading": "にちようび"
+         },
+         {
+          "text": "の"
+         },
+         {
+          "text": "朝",
+          "reading": "あさ"
+         },
+         {
+          "text": "…"
+         }
+        ],
+        "english": "Hawaii, Waikiki. One Sunday morning…",
+        "words": [
+         {
+          "word": "ある",
+          "reading": "ある",
+          "meaning": "a certain, one (day)"
+         },
+         {
+          "word": "日曜日",
+          "reading": "にちようび",
+          "meaning": "Sunday"
+         },
+         {
+          "word": "朝",
+          "reading": "あさ",
+          "meaning": "morning"
+         }
+        ]
+       },
+       {
+        "id": "1b",
+        "speaker": "ケン",
+        "japanese": "今日は最高の波だ！",
+        "segments": [
+         {
+          "text": "今日",
+          "reading": "きょう"
+         },
+         {
+          "text": "は"
+         },
+         {
+          "text": "最高",
+          "reading": "さいこう"
+         },
+         {
+          "text": "の"
+         },
+         {
+          "text": "波",
+          "reading": "なみ"
+         },
+         {
+          "text": "だ！"
+         }
+        ],
+        "english": "Today's waves are the best!",
+        "words": [
+         {
+          "word": "今日",
+          "reading": "きょう",
+          "meaning": "today"
+         },
+         {
+          "word": "最高",
+          "reading": "さいこう",
+          "meaning": "the best"
+         },
+         {
+          "word": "波",
+          "reading": "なみ",
+          "meaning": "wave"
+         }
+        ],
+        "grammarNote": "だ is the casual form of です. Ken talks casually with his family."
+       }
+      ]
+     },
+     {
+      "id": "p2",
+      "image": "waikiki_ep1_panel2",
+      "lines": [
+       {
+        "id": "2a",
+        "speaker": "ミナ",
+        "japanese": "パパ、また伝説のサーファーの話？",
+        "segments": [
+         {
+          "text": "パパ、また"
+         },
+         {
+          "text": "伝説",
+          "reading": "でんせつ"
+         },
+         {
+          "text": "のサーファーの"
+         },
+         {
+          "text": "話",
+          "reading": "はなし"
+         },
+         {
+          "text": "？"
+         }
+        ],
+        "english": "Dad, the \"legendary surfer\" story again?",
+        "words": [
+         {
+          "word": "また",
+          "reading": "また",
+          "meaning": "again"
+         },
+         {
+          "word": "伝説",
+          "reading": "でんせつ",
+          "meaning": "legend"
+         },
+         {
+          "word": "話",
+          "reading": "はなし",
+          "meaning": "story, talk"
+         }
+        ],
+        "grammarNote": "In casual speech a question can end with just ？ and a rising voice, without か."
+       }
+      ]
+     },
+     {
+      "id": "p3",
+      "image": "waikiki_ep1_panel3",
+      "lines": [
+       {
+        "id": "3a",
+        "speaker": "ケン",
+        "japanese": "昔、オレはこの海の伝説だったんだぜ！",
+        "segments": [
+         {
+          "text": "昔",
+          "reading": "むかし"
+         },
+         {
+          "text": "、オレはこの"
+         },
+         {
+          "text": "海",
+          "reading": "うみ"
+         },
+         {
+          "text": "の"
+         },
+         {
+          "text": "伝説",
+          "reading": "でんせつ"
+         },
+         {
+          "text": "だったんだぜ！"
+         }
+        ],
+        "english": "Back in the day, I was the legend of this ocean!",
+        "words": [
+         {
+          "word": "昔",
+          "reading": "むかし",
+          "meaning": "long ago, back in the day"
+         },
+         {
+          "word": "オレ",
+          "reading": "おれ",
+          "meaning": "I, me (rough, masculine)"
+         },
+         {
+          "word": "海",
+          "reading": "うみ",
+          "meaning": "ocean, sea"
+         },
+         {
+          "word": "だった",
+          "reading": "だった",
+          "meaning": "was (past of だ)"
+         }
+        ],
+        "grammarNote": "だったんだぜ = だった (was) + んだ (explaining) + ぜ, a rough, boastful ending guys use a lot in manga. キラーン is the sound of a sparkle."
+       }
+      ]
+     },
+     {
+      "id": "p4",
+      "image": "waikiki_ep1_panel4",
+      "lines": [
+       {
+        "id": "4a",
+        "speaker": "ブレイク",
+        "japanese": "ハハッ！おじさん、波が大きかったら、ケガするよ？",
+        "segments": [
+         {
+          "text": "ハハッ！おじさん、"
+         },
+         {
+          "text": "波",
+          "reading": "なみ"
+         },
+         {
+          "text": "が"
+         },
+         {
+          "text": "大",
+          "reading": "おお"
+         },
+         {
+          "text": "きかったら、ケガするよ？"
+         }
+        ],
+        "english": "Hah! Old man, if the waves are big, you'll get hurt, you know?",
+        "words": [
+         {
+          "word": "おじさん",
+          "reading": "おじさん",
+          "meaning": "mister, old man (any middle-aged man)"
+         },
+         {
+          "word": "大きい",
+          "reading": "おおきい",
+          "meaning": "big"
+         },
+         {
+          "word": "ケガする",
+          "reading": "けがする",
+          "meaning": "to get hurt"
+         }
+        ],
+        "grammarNote": "大きかったら is the たら \"if\" form: 大きい → 大きかった (past) + ら. First the waves are big, then the result: you get hurt."
+       }
+      ]
+     },
+     {
+      "id": "p5",
+      "image": "waikiki_ep1_panel5",
+      "lines": [
+       {
+        "id": "5a",
+        "speaker": "ソラ",
+        "japanese": "パパーッ！",
+        "segments": [
+         {
+          "text": "パパーッ！"
+         }
+        ],
+        "english": "Daaad!!",
+        "words": [
+         {
+          "word": "パパ",
+          "reading": "ぱぱ",
+          "meaning": "dad"
+         }
+        ],
+        "grammarNote": "Stretching a word with ー and ending it with ッ shows shouting. ドボーン is the sound of a big splash."
+       }
+      ]
+     },
+     {
+      "id": "p6",
+      "image": "waikiki_ep1_panel6",
+      "lines": [
+       {
+        "id": "6a",
+        "speaker": "カイじいさん",
+        "japanese": "あの動き…まさか…",
+        "segments": [
+         {
+          "text": "あの"
+         },
+         {
+          "text": "動",
+          "reading": "うご"
+         },
+         {
+          "text": "き…まさか…"
+         }
+        ],
+        "english": "That movement… it can't be…",
+        "words": [
+         {
+          "word": "あの",
+          "reading": "あの",
+          "meaning": "that (over there)"
+         },
+         {
+          "word": "動き",
+          "reading": "うごき",
+          "meaning": "movement, motion"
+         },
+         {
+          "word": "まさか",
+          "reading": "まさか",
+          "meaning": "no way, it can't be"
+         }
+        ]
+       },
+       {
+        "id": "6b",
+        "speaker": "カイじいさん",
+        "japanese": "ワイキキの雷…？",
+        "segments": [
+         {
+          "text": "ワイキキの"
+         },
+         {
+          "text": "雷",
+          "reading": "いかずち"
+         },
+         {
+          "text": "…？"
+         }
+        ],
+        "english": "The Thunder of Waikiki…?",
+        "words": [
+         {
+          "word": "雷",
+          "reading": "いかずち",
+          "meaning": "thunder (dramatic, old-fashioned reading; the everyday word is かみなり)"
+         }
+        ],
+        "grammarNote": "ギラッ is the sound of eyes glinting. つづく means \"to be continued.\""
+       }
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "id": "q1",
+      "prompt": "ケンは今日（きょう）の波（なみ）について何（なん）と言（い）いましたか。",
+      "hint": "What did Ken say about today's waves?",
+      "modelAnswer": "「今日（きょう）は最高（さいこう）の波（なみ）だ」と言（い）いました。"
+     },
+     {
+      "id": "q2",
+      "prompt": "ブレイクは、波（なみ）が大（おお）きかったら、ケンはどうなると言（い）いましたか。",
+      "hint": "Blake says if the waves are big, what will happen to Ken?",
+      "modelAnswer": "ケガすると言（い）いました。"
+     },
+     {
+      "id": "q3",
+      "prompt": "カイじいさんは、ケンのことをどう思（おも）っていると思（おも）いますか。",
+      "hint": "In your own words: what do you think Old Kai thinks about Ken?",
+      "modelAnswer": "昔（むかし）、ケンは「ワイキキの雷（いかずち）」という伝説（でんせつ）のサーファーだったと思（おも）っています。"
+     }
+    ]
+   }
+  ]
+ }
+]
