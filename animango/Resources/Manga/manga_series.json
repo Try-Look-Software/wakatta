@@ -1,383 +1,1331 @@
 [
- {
-  "id": "waikiki-oyaji",
-  "title": "ワイキキ・オヤジ伝説",
-  "titleReading": "わいきき・おやじでんせつ",
-  "englishTitle": "Legend of the Waikiki Dad",
-  "synopsis": "Ken, a clumsy 49-year-old surfer dad, swears he was once a legend of Waikiki. Nobody believes him… except one mysterious old shave-ice man.",
-  "episodes": [
-   {
-    "id": "waikiki-oyaji-1",
-    "number": 1,
-    "title": "伝説の男？",
-    "titleReading": "でんせつのおとこ？",
-    "englishTitle": "The Legendary Man?",
-    "panels": [
-     {
-      "id": "p1",
-      "image": "waikiki_ep1_panel1",
-      "lines": [
-       {
-        "id": "1a",
-        "speaker": "ナレーション",
-        "japanese": "ハワイ・ワイキキ。ある日曜日の朝…",
-        "segments": [
-         {
-          "text": "ハワイ・ワイキキ。ある"
-         },
-         {
-          "text": "日曜日",
-          "reading": "にちようび"
-         },
-         {
-          "text": "の"
-         },
-         {
-          "text": "朝",
-          "reading": "あさ"
-         },
-         {
-          "text": "…"
-         }
+  {
+    "id": "waikiki-oyaji",
+    "title": "ワイキキ・オヤジ伝説",
+    "titleReading": "わいきき・おやじでんせつ",
+    "englishTitle": "Legend of the Waikiki Dad",
+    "synopsis": "Ken, a clumsy 49-year-old surfer dad, swears he was once a legend of Waikiki. Nobody believes him… except one mysterious old shave-ice man.",
+    "episodes": [
+      {
+        "id": "waikiki-oyaji-1",
+        "number": 1,
+        "title": "伝説の男？",
+        "titleReading": "でんせつのおとこ？",
+        "englishTitle": "The Legendary Man?",
+        "panels": [
+          {
+            "id": "p1",
+            "image": "waikiki_ep1_panel1",
+            "lines": [
+              {
+                "id": "1a",
+                "speaker": "ナレーション",
+                "japanese": "ハワイ・ワイキキ。ある日曜日の朝…",
+                "segments": [
+                  {
+                    "text": "ハワイ・ワイキキ。ある"
+                  },
+                  {
+                    "text": "日曜日",
+                    "reading": "にちようび"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "…"
+                  }
+                ],
+                "english": "Hawaii, Waikiki. One Sunday morning…",
+                "words": [
+                  {
+                    "word": "ある",
+                    "reading": "ある",
+                    "meaning": "a certain, one (day)"
+                  },
+                  {
+                    "word": "日曜日",
+                    "reading": "にちようび",
+                    "meaning": "Sunday"
+                  },
+                  {
+                    "word": "朝",
+                    "reading": "あさ",
+                    "meaning": "morning"
+                  }
+                ]
+              },
+              {
+                "id": "1b",
+                "speaker": "ケン",
+                "japanese": "今日は最高の波だ！",
+                "segments": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "最高",
+                    "reading": "さいこう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "波",
+                    "reading": "なみ"
+                  },
+                  {
+                    "text": "だ！"
+                  }
+                ],
+                "english": "Today's waves are the best!",
+                "words": [
+                  {
+                    "word": "今日",
+                    "reading": "きょう",
+                    "meaning": "today"
+                  },
+                  {
+                    "word": "最高",
+                    "reading": "さいこう",
+                    "meaning": "the best"
+                  },
+                  {
+                    "word": "波",
+                    "reading": "なみ",
+                    "meaning": "wave"
+                  }
+                ],
+                "grammarNote": "だ is the casual form of です. Ken talks casually with his family."
+              }
+            ]
+          },
+          {
+            "id": "p2",
+            "image": "waikiki_ep1_panel2",
+            "lines": [
+              {
+                "id": "2a",
+                "speaker": "ミナ",
+                "japanese": "パパ、また伝説のサーファーの話？",
+                "segments": [
+                  {
+                    "text": "パパ、また"
+                  },
+                  {
+                    "text": "伝説",
+                    "reading": "でんせつ"
+                  },
+                  {
+                    "text": "のサーファーの"
+                  },
+                  {
+                    "text": "話",
+                    "reading": "はなし"
+                  },
+                  {
+                    "text": "？"
+                  }
+                ],
+                "english": "Dad, the \"legendary surfer\" story again?",
+                "words": [
+                  {
+                    "word": "また",
+                    "reading": "また",
+                    "meaning": "again"
+                  },
+                  {
+                    "word": "伝説",
+                    "reading": "でんせつ",
+                    "meaning": "legend"
+                  },
+                  {
+                    "word": "話",
+                    "reading": "はなし",
+                    "meaning": "story, talk"
+                  }
+                ],
+                "grammarNote": "In casual speech a question can end with just ？ and a rising voice, without か."
+              }
+            ]
+          },
+          {
+            "id": "p3",
+            "image": "waikiki_ep1_panel3",
+            "lines": [
+              {
+                "id": "3a",
+                "speaker": "ケン",
+                "japanese": "昔、オレはこの海の伝説だったんだぜ！",
+                "segments": [
+                  {
+                    "text": "昔",
+                    "reading": "むかし"
+                  },
+                  {
+                    "text": "、オレはこの"
+                  },
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "伝説",
+                    "reading": "でんせつ"
+                  },
+                  {
+                    "text": "だったんだぜ！"
+                  }
+                ],
+                "english": "Back in the day, I was the legend of this ocean!",
+                "words": [
+                  {
+                    "word": "昔",
+                    "reading": "むかし",
+                    "meaning": "long ago, back in the day"
+                  },
+                  {
+                    "word": "オレ",
+                    "reading": "おれ",
+                    "meaning": "I, me (rough, masculine)"
+                  },
+                  {
+                    "word": "海",
+                    "reading": "うみ",
+                    "meaning": "ocean, sea"
+                  },
+                  {
+                    "word": "だった",
+                    "reading": "だった",
+                    "meaning": "was (past of だ)"
+                  }
+                ],
+                "grammarNote": "だったんだぜ = だった (was) + んだ (explaining) + ぜ, a rough, boastful ending guys use a lot in manga. キラーン is the sound of a sparkle."
+              }
+            ]
+          },
+          {
+            "id": "p4",
+            "image": "waikiki_ep1_panel4",
+            "lines": [
+              {
+                "id": "4a",
+                "speaker": "ブレイク",
+                "japanese": "ハハッ！おじさん、波が大きかったら、ケガするよ？",
+                "segments": [
+                  {
+                    "text": "ハハッ！おじさん、"
+                  },
+                  {
+                    "text": "波",
+                    "reading": "なみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "きかったら、ケガするよ？"
+                  }
+                ],
+                "english": "Hah! Old man, if the waves are big, you'll get hurt, you know?",
+                "words": [
+                  {
+                    "word": "おじさん",
+                    "reading": "おじさん",
+                    "meaning": "mister, old man (any middle-aged man)"
+                  },
+                  {
+                    "word": "大きい",
+                    "reading": "おおきい",
+                    "meaning": "big"
+                  },
+                  {
+                    "word": "ケガする",
+                    "reading": "けがする",
+                    "meaning": "to get hurt"
+                  }
+                ],
+                "grammarNote": "大きかったら is the たら \"if\" form: 大きい → 大きかった (past) + ら. First the waves are big, then the result: you get hurt."
+              }
+            ]
+          },
+          {
+            "id": "p5",
+            "image": "waikiki_ep1_panel5",
+            "lines": [
+              {
+                "id": "5a",
+                "speaker": "ソラ",
+                "japanese": "パパーッ！",
+                "segments": [
+                  {
+                    "text": "パパーッ！"
+                  }
+                ],
+                "english": "Daaad!!",
+                "words": [
+                  {
+                    "word": "パパ",
+                    "reading": "ぱぱ",
+                    "meaning": "dad"
+                  }
+                ],
+                "grammarNote": "Stretching a word with ー and ending it with ッ shows shouting. ドボーン is the sound of a big splash."
+              }
+            ]
+          },
+          {
+            "id": "p6",
+            "image": "waikiki_ep1_panel6",
+            "lines": [
+              {
+                "id": "6a",
+                "speaker": "カイじいさん",
+                "japanese": "あの動き…まさか…",
+                "segments": [
+                  {
+                    "text": "あの"
+                  },
+                  {
+                    "text": "動",
+                    "reading": "うご"
+                  },
+                  {
+                    "text": "き…まさか…"
+                  }
+                ],
+                "english": "That movement… it can't be…",
+                "words": [
+                  {
+                    "word": "あの",
+                    "reading": "あの",
+                    "meaning": "that (over there)"
+                  },
+                  {
+                    "word": "動き",
+                    "reading": "うごき",
+                    "meaning": "movement, motion"
+                  },
+                  {
+                    "word": "まさか",
+                    "reading": "まさか",
+                    "meaning": "no way, it can't be"
+                  }
+                ]
+              },
+              {
+                "id": "6b",
+                "speaker": "カイじいさん",
+                "japanese": "ワイキキの雷…？",
+                "segments": [
+                  {
+                    "text": "ワイキキの"
+                  },
+                  {
+                    "text": "雷",
+                    "reading": "いかずち"
+                  },
+                  {
+                    "text": "…？"
+                  }
+                ],
+                "english": "The Thunder of Waikiki…?",
+                "words": [
+                  {
+                    "word": "雷",
+                    "reading": "いかずち",
+                    "meaning": "thunder (dramatic, old-fashioned reading; the everyday word is かみなり)"
+                  }
+                ],
+                "grammarNote": "ギラッ is the sound of eyes glinting. つづく means \"to be continued.\""
+              }
+            ]
+          }
         ],
-        "english": "Hawaii, Waikiki. One Sunday morning…",
-        "words": [
-         {
-          "word": "ある",
-          "reading": "ある",
-          "meaning": "a certain, one (day)"
-         },
-         {
-          "word": "日曜日",
-          "reading": "にちようび",
-          "meaning": "Sunday"
-         },
-         {
-          "word": "朝",
-          "reading": "あさ",
-          "meaning": "morning"
-         }
+        "questions": [
+          {
+            "id": "q1",
+            "prompt": "ケンは今日（きょう）の波（なみ）について何（なん）と言（い）いましたか。",
+            "hint": "What did Ken say about today's waves?",
+            "modelAnswer": "「今日（きょう）は最高（さいこう）の波（なみ）だ」と言（い）いました。"
+          },
+          {
+            "id": "q2",
+            "prompt": "ブレイクは、波（なみ）が大（おお）きかったら、ケンはどうなると言（い）いましたか。",
+            "hint": "Blake says if the waves are big, what will happen to Ken?",
+            "modelAnswer": "ケガすると言（い）いました。"
+          },
+          {
+            "id": "q3",
+            "prompt": "カイじいさんは、ケンのことをどう思（おも）っていると思（おも）いますか。",
+            "hint": "In your own words: what do you think Old Kai thinks about Ken?",
+            "modelAnswer": "昔（むかし）、ケンは「ワイキキの雷（いかずち）」という伝説（でんせつ）のサーファーだったと思（おも）っています。"
+          }
         ]
-       },
-       {
-        "id": "1b",
-        "speaker": "ケン",
-        "japanese": "今日は最高の波だ！",
-        "segments": [
-         {
-          "text": "今日",
-          "reading": "きょう"
-         },
-         {
-          "text": "は"
-         },
-         {
-          "text": "最高",
-          "reading": "さいこう"
-         },
-         {
-          "text": "の"
-         },
-         {
-          "text": "波",
-          "reading": "なみ"
-         },
-         {
-          "text": "だ！"
-         }
+      },
+      {
+        "id": "waikiki-oyaji-2",
+        "number": 2,
+        "title": "カイじいさんの秘密",
+        "titleReading": "かいじいさんのひみつ",
+        "englishTitle": "Old Kai's Secret",
+        "panels": [
+          {
+            "id": "p1",
+            "image": "waikiki_ep2_panel1",
+            "lines": [
+              {
+                "id": "1a",
+                "speaker": "ソラ",
+                "japanese": "パパ、かき氷食べたい！",
+                "segments": [
+                  {
+                    "text": "パパ、かき"
+                  },
+                  {
+                    "text": "氷",
+                    "reading": "ごおり"
+                  },
+                  {
+                    "text": "食",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "べたい！"
+                  }
+                ],
+                "english": "Dad, I want shave ice!",
+                "words": [
+                  {
+                    "word": "かき氷",
+                    "reading": "かきごおり",
+                    "meaning": "shave ice"
+                  },
+                  {
+                    "word": "食べたい",
+                    "reading": "たべたい",
+                    "meaning": "want to eat"
+                  }
+                ],
+                "grammarNote": "〜たい means \"want to (do).\" 食べる → 食べたい."
+              },
+              {
+                "id": "1b",
+                "speaker": "ケン",
+                "japanese": "よし、一番大きいのを買おう！",
+                "segments": [
+                  {
+                    "text": "よし、"
+                  },
+                  {
+                    "text": "一番",
+                    "reading": "いちばん"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "きいのを"
+                  },
+                  {
+                    "text": "買",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "おう！"
+                  }
+                ],
+                "english": "All right, let's buy the biggest one!",
+                "words": [
+                  {
+                    "word": "一番",
+                    "reading": "いちばん",
+                    "meaning": "the most, number one"
+                  },
+                  {
+                    "word": "買おう",
+                    "reading": "かおう",
+                    "meaning": "let's buy"
+                  }
+                ],
+                "grammarNote": "買おう is the casual \"let's\" form of 買う (to buy)."
+              }
+            ]
+          },
+          {
+            "id": "p2",
+            "image": "waikiki_ep2_panel2",
+            "lines": [
+              {
+                "id": "2a",
+                "speaker": "カイじいさん",
+                "japanese": "おまえさん…サーフィンをしたことがあるじゃろう？",
+                "segments": [
+                  {
+                    "text": "おまえさん…サーフィンをしたことがあるじゃろう？"
+                  }
+                ],
+                "english": "You there… you've surfed before, haven't you?",
+                "words": [
+                  {
+                    "word": "おまえさん",
+                    "reading": "おまえさん",
+                    "meaning": "you (old-fashioned, from an older man)"
+                  },
+                  {
+                    "word": "〜たことがある",
+                    "reading": "〜たことがある",
+                    "meaning": "have done (before)"
+                  }
+                ],
+                "grammarNote": "したことがある = have done before. じゃろう is an old man's way of saying だろう (\"right?\"). Old characters in manga talk like this."
+              }
+            ]
+          },
+          {
+            "id": "p3",
+            "image": "waikiki_ep2_panel3",
+            "lines": [
+              {
+                "id": "3a",
+                "speaker": "ケン",
+                "japanese": "えっ！？ど、どうしてわかったんですか？",
+                "segments": [
+                  {
+                    "text": "えっ！？ど、どうしてわかったんですか？"
+                  }
+                ],
+                "english": "Huh!? H-how did you know?",
+                "words": [
+                  {
+                    "word": "どうして",
+                    "reading": "どうして",
+                    "meaning": "why, how come"
+                  },
+                  {
+                    "word": "わかる",
+                    "reading": "わかる",
+                    "meaning": "to understand, to know"
+                  }
+                ],
+                "grammarNote": "わかったんですか = わかった (knew) + んですか (asking for an explanation, polite)."
+              }
+            ]
+          },
+          {
+            "id": "p4",
+            "image": "waikiki_ep2_panel4",
+            "lines": [
+              {
+                "id": "4a",
+                "speaker": "カイじいさん",
+                "japanese": "二十五年前、この写真をとったんじゃ。",
+                "segments": [
+                  {
+                    "text": "二十五年前",
+                    "reading": "にじゅうごねんまえ"
+                  },
+                  {
+                    "text": "、この"
+                  },
+                  {
+                    "text": "写真",
+                    "reading": "しゃしん"
+                  },
+                  {
+                    "text": "をとったんじゃ。"
+                  }
+                ],
+                "english": "I took this photo twenty-five years ago.",
+                "words": [
+                  {
+                    "word": "二十五年前",
+                    "reading": "にじゅうごねんまえ",
+                    "meaning": "25 years ago"
+                  },
+                  {
+                    "word": "写真",
+                    "reading": "しゃしん",
+                    "meaning": "photo"
+                  },
+                  {
+                    "word": "とる",
+                    "reading": "とる",
+                    "meaning": "to take (a photo)"
+                  }
+                ],
+                "grammarNote": "〜年前 = \"... years ago.\" じゃ is an old man's だ."
+              }
+            ]
+          },
+          {
+            "id": "p5",
+            "image": "waikiki_ep2_panel5",
+            "lines": [
+              {
+                "id": "5a",
+                "speaker": "ソラ",
+                "japanese": "これ、パパ！？かっこいい！",
+                "segments": [
+                  {
+                    "text": "これ、パパ！？かっこいい！"
+                  }
+                ],
+                "english": "Is this you, Dad!? So cool!",
+                "words": [
+                  {
+                    "word": "かっこいい",
+                    "reading": "かっこいい",
+                    "meaning": "cool"
+                  }
+                ]
+              },
+              {
+                "id": "5b",
+                "speaker": "ケン",
+                "japanese": "む、昔の話だよ…",
+                "segments": [
+                  {
+                    "text": "む、"
+                  },
+                  {
+                    "text": "昔",
+                    "reading": "むかし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "話",
+                    "reading": "はなし"
+                  },
+                  {
+                    "text": "だよ…"
+                  }
+                ],
+                "english": "Th-that's an old story…",
+                "words": [
+                  {
+                    "word": "昔",
+                    "reading": "むかし",
+                    "meaning": "long ago"
+                  },
+                  {
+                    "word": "話",
+                    "reading": "はなし",
+                    "meaning": "story"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "p6",
+            "image": "waikiki_ep2_panel6",
+            "lines": [
+              {
+                "id": "6a",
+                "speaker": "カイじいさん",
+                "japanese": "もう一度波に乗りたいなら、わしが教えてやろう。",
+                "segments": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "一度",
+                    "reading": "いちど"
+                  },
+                  {
+                    "text": "波",
+                    "reading": "なみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "りたいなら、わしが"
+                  },
+                  {
+                    "text": "教",
+                    "reading": "おし"
+                  },
+                  {
+                    "text": "えてやろう。"
+                  }
+                ],
+                "english": "If you want to ride the waves again, I'll teach you.",
+                "words": [
+                  {
+                    "word": "もう一度",
+                    "reading": "もういちど",
+                    "meaning": "once more, again"
+                  },
+                  {
+                    "word": "〜なら",
+                    "reading": "〜なら",
+                    "meaning": "if (that's the case)"
+                  },
+                  {
+                    "word": "わし",
+                    "reading": "わし",
+                    "meaning": "I (old man's word)"
+                  },
+                  {
+                    "word": "教える",
+                    "reading": "おしえる",
+                    "meaning": "to teach"
+                  }
+                ],
+                "grammarNote": "乗りたいなら uses なら: \"if that's what you want, then…\" — advice that builds on someone's wish."
+              }
+            ]
+          }
         ],
-        "english": "Today's waves are the best!",
-        "words": [
-         {
-          "word": "今日",
-          "reading": "きょう",
-          "meaning": "today"
-         },
-         {
-          "word": "最高",
-          "reading": "さいこう",
-          "meaning": "the best"
-         },
-         {
-          "word": "波",
-          "reading": "なみ",
-          "meaning": "wave"
-         }
-        ],
-        "grammarNote": "だ is the casual form of です. Ken talks casually with his family."
-       }
-      ]
-     },
-     {
-      "id": "p2",
-      "image": "waikiki_ep1_panel2",
-      "lines": [
-       {
-        "id": "2a",
-        "speaker": "ミナ",
-        "japanese": "パパ、また伝説のサーファーの話？",
-        "segments": [
-         {
-          "text": "パパ、また"
-         },
-         {
-          "text": "伝説",
-          "reading": "でんせつ"
-         },
-         {
-          "text": "のサーファーの"
-         },
-         {
-          "text": "話",
-          "reading": "はなし"
-         },
-         {
-          "text": "？"
-         }
-        ],
-        "english": "Dad, the \"legendary surfer\" story again?",
-        "words": [
-         {
-          "word": "また",
-          "reading": "また",
-          "meaning": "again"
-         },
-         {
-          "word": "伝説",
-          "reading": "でんせつ",
-          "meaning": "legend"
-         },
-         {
-          "word": "話",
-          "reading": "はなし",
-          "meaning": "story, talk"
-         }
-        ],
-        "grammarNote": "In casual speech a question can end with just ？ and a rising voice, without か."
-       }
-      ]
-     },
-     {
-      "id": "p3",
-      "image": "waikiki_ep1_panel3",
-      "lines": [
-       {
-        "id": "3a",
-        "speaker": "ケン",
-        "japanese": "昔、オレはこの海の伝説だったんだぜ！",
-        "segments": [
-         {
-          "text": "昔",
-          "reading": "むかし"
-         },
-         {
-          "text": "、オレはこの"
-         },
-         {
-          "text": "海",
-          "reading": "うみ"
-         },
-         {
-          "text": "の"
-         },
-         {
-          "text": "伝説",
-          "reading": "でんせつ"
-         },
-         {
-          "text": "だったんだぜ！"
-         }
-        ],
-        "english": "Back in the day, I was the legend of this ocean!",
-        "words": [
-         {
-          "word": "昔",
-          "reading": "むかし",
-          "meaning": "long ago, back in the day"
-         },
-         {
-          "word": "オレ",
-          "reading": "おれ",
-          "meaning": "I, me (rough, masculine)"
-         },
-         {
-          "word": "海",
-          "reading": "うみ",
-          "meaning": "ocean, sea"
-         },
-         {
-          "word": "だった",
-          "reading": "だった",
-          "meaning": "was (past of だ)"
-         }
-        ],
-        "grammarNote": "だったんだぜ = だった (was) + んだ (explaining) + ぜ, a rough, boastful ending guys use a lot in manga. キラーン is the sound of a sparkle."
-       }
-      ]
-     },
-     {
-      "id": "p4",
-      "image": "waikiki_ep1_panel4",
-      "lines": [
-       {
-        "id": "4a",
-        "speaker": "ブレイク",
-        "japanese": "ハハッ！おじさん、波が大きかったら、ケガするよ？",
-        "segments": [
-         {
-          "text": "ハハッ！おじさん、"
-         },
-         {
-          "text": "波",
-          "reading": "なみ"
-         },
-         {
-          "text": "が"
-         },
-         {
-          "text": "大",
-          "reading": "おお"
-         },
-         {
-          "text": "きかったら、ケガするよ？"
-         }
-        ],
-        "english": "Hah! Old man, if the waves are big, you'll get hurt, you know?",
-        "words": [
-         {
-          "word": "おじさん",
-          "reading": "おじさん",
-          "meaning": "mister, old man (any middle-aged man)"
-         },
-         {
-          "word": "大きい",
-          "reading": "おおきい",
-          "meaning": "big"
-         },
-         {
-          "word": "ケガする",
-          "reading": "けがする",
-          "meaning": "to get hurt"
-         }
-        ],
-        "grammarNote": "大きかったら is the たら \"if\" form: 大きい → 大きかった (past) + ら. First the waves are big, then the result: you get hurt."
-       }
-      ]
-     },
-     {
-      "id": "p5",
-      "image": "waikiki_ep1_panel5",
-      "lines": [
-       {
-        "id": "5a",
-        "speaker": "ソラ",
-        "japanese": "パパーッ！",
-        "segments": [
-         {
-          "text": "パパーッ！"
-         }
-        ],
-        "english": "Daaad!!",
-        "words": [
-         {
-          "word": "パパ",
-          "reading": "ぱぱ",
-          "meaning": "dad"
-         }
-        ],
-        "grammarNote": "Stretching a word with ー and ending it with ッ shows shouting. ドボーン is the sound of a big splash."
-       }
-      ]
-     },
-     {
-      "id": "p6",
-      "image": "waikiki_ep1_panel6",
-      "lines": [
-       {
-        "id": "6a",
-        "speaker": "カイじいさん",
-        "japanese": "あの動き…まさか…",
-        "segments": [
-         {
-          "text": "あの"
-         },
-         {
-          "text": "動",
-          "reading": "うご"
-         },
-         {
-          "text": "き…まさか…"
-         }
-        ],
-        "english": "That movement… it can't be…",
-        "words": [
-         {
-          "word": "あの",
-          "reading": "あの",
-          "meaning": "that (over there)"
-         },
-         {
-          "word": "動き",
-          "reading": "うごき",
-          "meaning": "movement, motion"
-         },
-         {
-          "word": "まさか",
-          "reading": "まさか",
-          "meaning": "no way, it can't be"
-         }
+        "questions": [
+          {
+            "id": "q1",
+            "prompt": "ソラは何（なに）を食（た）べたかったですか。",
+            "hint": "What did Sora want to eat?",
+            "modelAnswer": "かき氷（ごおり）を食（た）べたかったです。"
+          },
+          {
+            "id": "q2",
+            "prompt": "カイじいさんは、何年前（なんねんまえ）に写真（しゃしん）をとりましたか。",
+            "hint": "How many years ago did Old Kai take the photo?",
+            "modelAnswer": "二十五年前（にじゅうごねんまえ）です。"
+          },
+          {
+            "id": "q3",
+            "prompt": "カイじいさんは、ケンに何（なに）をしてあげると言（い）いましたか。",
+            "hint": "What did Old Kai offer to do for Ken?",
+            "modelAnswer": "サーフィンを教（おし）えてあげると言（い）いました。"
+          }
         ]
-       },
-       {
-        "id": "6b",
-        "speaker": "カイじいさん",
-        "japanese": "ワイキキの雷…？",
-        "segments": [
-         {
-          "text": "ワイキキの"
-         },
-         {
-          "text": "雷",
-          "reading": "いかずち"
-         },
-         {
-          "text": "…？"
-         }
+      },
+      {
+        "id": "waikiki-oyaji-3",
+        "number": 3,
+        "title": "特訓開始！",
+        "titleReading": "とっくんかいし！",
+        "englishTitle": "Training Begins!",
+        "panels": [
+          {
+            "id": "p1",
+            "image": "waikiki_ep3_panel1",
+            "lines": [
+              {
+                "id": "1a",
+                "speaker": "カイじいさん",
+                "japanese": "朝五時じゃ！起きんか！",
+                "segments": [
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "五時",
+                    "reading": "ごじ"
+                  },
+                  {
+                    "text": "じゃ！"
+                  },
+                  {
+                    "text": "起",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "きんか！"
+                  }
+                ],
+                "english": "It's five in the morning! Wake up!",
+                "words": [
+                  {
+                    "word": "朝",
+                    "reading": "あさ",
+                    "meaning": "morning"
+                  },
+                  {
+                    "word": "五時",
+                    "reading": "ごじ",
+                    "meaning": "five o'clock"
+                  },
+                  {
+                    "word": "起きる",
+                    "reading": "おきる",
+                    "meaning": "to wake up"
+                  }
+                ],
+                "grammarNote": "起きんか is an old, rough way to say 起きないか (\"won't you get up!\")."
+              },
+              {
+                "id": "1b",
+                "speaker": "ケン",
+                "japanese": "ね、ねむい…",
+                "segments": [
+                  {
+                    "text": "ね、ねむい…"
+                  }
+                ],
+                "english": "S-so sleepy…",
+                "words": [
+                  {
+                    "word": "ねむい",
+                    "reading": "ねむい",
+                    "meaning": "sleepy"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "p2",
+            "image": "waikiki_ep3_panel2",
+            "lines": [
+              {
+                "id": "2a",
+                "speaker": "カイじいさん",
+                "japanese": "この氷を持ちながら走るんじゃ！",
+                "segments": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "氷",
+                    "reading": "こおり"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "持",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "ちながら"
+                  },
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "るんじゃ！"
+                  }
+                ],
+                "english": "Run while carrying this ice!",
+                "words": [
+                  {
+                    "word": "氷",
+                    "reading": "こおり",
+                    "meaning": "ice"
+                  },
+                  {
+                    "word": "持つ",
+                    "reading": "もつ",
+                    "meaning": "to hold, carry"
+                  },
+                  {
+                    "word": "〜ながら",
+                    "reading": "〜ながら",
+                    "meaning": "while (doing)"
+                  },
+                  {
+                    "word": "走る",
+                    "reading": "はしる",
+                    "meaning": "to run"
+                  }
+                ],
+                "grammarNote": "持ちながら走る: 〜ながら joins two actions done at the same time. The verb before ながら uses its ます-stem (持ちます → 持ち)."
+              }
+            ]
+          },
+          {
+            "id": "p3",
+            "image": "waikiki_ep3_panel3",
+            "lines": [
+              {
+                "id": "3a",
+                "speaker": "ミナ",
+                "japanese": "パパ、たおれそう！",
+                "segments": [
+                  {
+                    "text": "パパ、たおれそう！"
+                  }
+                ],
+                "english": "Dad, you look like you're about to fall!",
+                "words": [
+                  {
+                    "word": "たおれる",
+                    "reading": "たおれる",
+                    "meaning": "to fall over"
+                  },
+                  {
+                    "word": "〜そう",
+                    "reading": "〜そう",
+                    "meaning": "looks like (about to)"
+                  }
+                ],
+                "grammarNote": "たおれそう = たおれる → たおれ + そう: \"looks like it's about to fall.\""
+              }
+            ]
+          },
+          {
+            "id": "p4",
+            "image": "waikiki_ep3_panel4",
+            "lines": [
+              {
+                "id": "4a",
+                "speaker": "ソラ",
+                "japanese": "パパ、がんばって！",
+                "segments": [
+                  {
+                    "text": "パパ、がんばって！"
+                  }
+                ],
+                "english": "Go for it, Dad!",
+                "words": [
+                  {
+                    "word": "がんばる",
+                    "reading": "がんばる",
+                    "meaning": "to do one's best"
+                  }
+                ],
+                "grammarNote": "がんばって is how you cheer someone on: \"Hang in there! / You can do it!\""
+              }
+            ]
+          },
+          {
+            "id": "p5",
+            "image": "waikiki_ep3_panel5",
+            "lines": [
+              {
+                "id": "5a",
+                "speaker": "カイじいさん",
+                "japanese": "毎日練習すれば、体は思い出す。",
+                "segments": [
+                  {
+                    "text": "毎日",
+                    "reading": "まいにち"
+                  },
+                  {
+                    "text": "練習",
+                    "reading": "れんしゅう"
+                  },
+                  {
+                    "text": "すれば、"
+                  },
+                  {
+                    "text": "体",
+                    "reading": "からだ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す。"
+                  }
+                ],
+                "english": "If you practice every day, your body will remember.",
+                "words": [
+                  {
+                    "word": "毎日",
+                    "reading": "まいにち",
+                    "meaning": "every day"
+                  },
+                  {
+                    "word": "練習",
+                    "reading": "れんしゅう",
+                    "meaning": "practice"
+                  },
+                  {
+                    "word": "〜ば",
+                    "reading": "〜ば",
+                    "meaning": "if (general condition)"
+                  },
+                  {
+                    "word": "思い出す",
+                    "reading": "おもいだす",
+                    "meaning": "to remember, recall"
+                  }
+                ],
+                "grammarNote": "練習すれば uses the ば form: する → すれば. ば is for general truths: if you do A, B follows."
+              }
+            ]
+          },
+          {
+            "id": "p6",
+            "image": "waikiki_ep3_panel6",
+            "lines": [
+              {
+                "id": "6a",
+                "speaker": "ケン",
+                "japanese": "もう一度…あの波に乗るんだ！",
+                "segments": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "一度",
+                    "reading": "いちど"
+                  },
+                  {
+                    "text": "…あの"
+                  },
+                  {
+                    "text": "波",
+                    "reading": "なみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "るんだ！"
+                  }
+                ],
+                "english": "One more time… I'm going to ride that wave!",
+                "words": [
+                  {
+                    "word": "もう一度",
+                    "reading": "もういちど",
+                    "meaning": "once more"
+                  },
+                  {
+                    "word": "あの",
+                    "reading": "あの",
+                    "meaning": "that (over there)"
+                  },
+                  {
+                    "word": "乗る",
+                    "reading": "のる",
+                    "meaning": "to ride"
+                  }
+                ],
+                "grammarNote": "乗るんだ: んだ adds determination, like \"I'm GOING to ride it!\""
+              }
+            ]
+          }
         ],
-        "english": "The Thunder of Waikiki…?",
-        "words": [
-         {
-          "word": "雷",
-          "reading": "いかずち",
-          "meaning": "thunder (dramatic, old-fashioned reading; the everyday word is かみなり)"
-         }
+        "questions": [
+          {
+            "id": "q1",
+            "prompt": "カイじいさんは、ケンを何時（なんじ）に起（お）こしましたか。",
+            "hint": "What time did Old Kai wake Ken up?",
+            "modelAnswer": "朝（あさ）五時（ごじ）に起（お）こしました。"
+          },
+          {
+            "id": "q2",
+            "prompt": "ケンは何（なに）を持（も）ちながら走（はし）りましたか。",
+            "hint": "What did Ken carry while running?",
+            "modelAnswer": "氷（こおり）を持（も）ちながら走（はし）りました。"
+          },
+          {
+            "id": "q3",
+            "prompt": "カイじいさんによると、毎日（まいにち）練習（れんしゅう）すれば、どうなりますか。",
+            "hint": "According to Old Kai, what happens if you practice every day?",
+            "modelAnswer": "体（からだ）が思（おも）い出（だ）します。"
+          }
+        ]
+      },
+      {
+        "id": "waikiki-oyaji-4",
+        "number": 4,
+        "title": "ブレイクの挑戦",
+        "titleReading": "ぶれいくのちょうせん",
+        "englishTitle": "Blake's Challenge",
+        "panels": [
+          {
+            "id": "p1",
+            "image": "waikiki_ep4_panel1",
+            "lines": [
+              {
+                "id": "1a",
+                "speaker": "ブレイク",
+                "japanese": "おじさん、まだ練習してるの？",
+                "segments": [
+                  {
+                    "text": "おじさん、まだ"
+                  },
+                  {
+                    "text": "練習",
+                    "reading": "れんしゅう"
+                  },
+                  {
+                    "text": "してるの？"
+                  }
+                ],
+                "english": "Old man, you're still practicing?",
+                "words": [
+                  {
+                    "word": "まだ",
+                    "reading": "まだ",
+                    "meaning": "still"
+                  },
+                  {
+                    "word": "練習する",
+                    "reading": "れんしゅうする",
+                    "meaning": "to practice"
+                  }
+                ],
+                "grammarNote": "してるの is casual for しているの. Dropping い from ている is very common in speech."
+              }
+            ]
+          },
+          {
+            "id": "p2",
+            "image": "waikiki_ep4_panel2",
+            "lines": [
+              {
+                "id": "2a",
+                "speaker": "ブレイク",
+                "japanese": "来週の日曜日、オレと勝負しろ！",
+                "segments": [
+                  {
+                    "text": "来週",
+                    "reading": "らいしゅう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "日曜日",
+                    "reading": "にちようび"
+                  },
+                  {
+                    "text": "、オレと"
+                  },
+                  {
+                    "text": "勝負",
+                    "reading": "しょうぶ"
+                  },
+                  {
+                    "text": "しろ！"
+                  }
+                ],
+                "english": "Next Sunday, have a contest with me!",
+                "words": [
+                  {
+                    "word": "来週",
+                    "reading": "らいしゅう",
+                    "meaning": "next week"
+                  },
+                  {
+                    "word": "勝負",
+                    "reading": "しょうぶ",
+                    "meaning": "match, contest"
+                  },
+                  {
+                    "word": "〜しろ",
+                    "reading": "〜しろ",
+                    "meaning": "do it! (rough command)"
+                  }
+                ],
+                "grammarNote": "しろ is the rough command form of する. Rivals in manga love it."
+              }
+            ]
+          },
+          {
+            "id": "p3",
+            "image": "waikiki_ep4_panel3",
+            "lines": [
+              {
+                "id": "3a",
+                "speaker": "ブレイク",
+                "japanese": "もし負けたら、もう伝説の話はするなよ。",
+                "segments": [
+                  {
+                    "text": "もし"
+                  },
+                  {
+                    "text": "負",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "けたら、もう"
+                  },
+                  {
+                    "text": "伝説",
+                    "reading": "でんせつ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "話",
+                    "reading": "はなし"
+                  },
+                  {
+                    "text": "はするなよ。"
+                  }
+                ],
+                "english": "If you lose, don't ever tell that legend story again.",
+                "words": [
+                  {
+                    "word": "もし",
+                    "reading": "もし",
+                    "meaning": "if (adds emphasis)"
+                  },
+                  {
+                    "word": "負ける",
+                    "reading": "まける",
+                    "meaning": "to lose"
+                  },
+                  {
+                    "word": "〜な",
+                    "reading": "〜な",
+                    "meaning": "don't! (rough negative command)"
+                  }
+                ],
+                "grammarNote": "負けたら uses たら: 負ける → 負けた + ら. もし just stresses \"if.\" するな = don't do it."
+              }
+            ]
+          },
+          {
+            "id": "p4",
+            "image": "waikiki_ep4_panel4",
+            "lines": [
+              {
+                "id": "4a",
+                "speaker": "ミナ",
+                "japanese": "パパは負けないよ！",
+                "segments": [
+                  {
+                    "text": "パパは"
+                  },
+                  {
+                    "text": "負",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "けないよ！"
+                  }
+                ],
+                "english": "Dad won't lose!",
+                "words": [
+                  {
+                    "word": "負けない",
+                    "reading": "まけない",
+                    "meaning": "won't lose"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "p5",
+            "image": "waikiki_ep4_panel5",
+            "lines": [
+              {
+                "id": "5a",
+                "speaker": "ケン",
+                "japanese": "よ、よし…やってやる！",
+                "segments": [
+                  {
+                    "text": "よ、よし…やってやる！"
+                  }
+                ],
+                "english": "R-right… I'll do it!",
+                "words": [
+                  {
+                    "word": "やる",
+                    "reading": "やる",
+                    "meaning": "to do (casual)"
+                  },
+                  {
+                    "word": "〜てやる",
+                    "reading": "〜てやる",
+                    "meaning": "(I'll) do it! (tough, determined)"
+                  }
+                ],
+                "grammarNote": "やってやる sounds tough and determined, like \"I'll show you!\""
+              }
+            ]
+          },
+          {
+            "id": "p6",
+            "image": "waikiki_ep4_panel6",
+            "lines": [
+              {
+                "id": "6a",
+                "speaker": "カイじいさん",
+                "japanese": "おもしろくなってきたのう…",
+                "segments": [
+                  {
+                    "text": "おもしろくなってきたのう…"
+                  }
+                ],
+                "english": "Things are getting interesting…",
+                "words": [
+                  {
+                    "word": "おもしろい",
+                    "reading": "おもしろい",
+                    "meaning": "interesting, fun"
+                  },
+                  {
+                    "word": "〜てきた",
+                    "reading": "〜てきた",
+                    "meaning": "has started to (become)"
+                  }
+                ],
+                "grammarNote": "なってきた = has gradually become. のう is an old man's sentence ending, like ね."
+              }
+            ]
+          }
         ],
-        "grammarNote": "ギラッ is the sound of eyes glinting. つづく means \"to be continued.\""
-       }
-      ]
-     }
-    ],
-    "questions": [
-     {
-      "id": "q1",
-      "prompt": "ケンは今日（きょう）の波（なみ）について何（なん）と言（い）いましたか。",
-      "hint": "What did Ken say about today's waves?",
-      "modelAnswer": "「今日（きょう）は最高（さいこう）の波（なみ）だ」と言（い）いました。"
-     },
-     {
-      "id": "q2",
-      "prompt": "ブレイクは、波（なみ）が大（おお）きかったら、ケンはどうなると言（い）いましたか。",
-      "hint": "Blake says if the waves are big, what will happen to Ken?",
-      "modelAnswer": "ケガすると言（い）いました。"
-     },
-     {
-      "id": "q3",
-      "prompt": "カイじいさんは、ケンのことをどう思（おも）っていると思（おも）いますか。",
-      "hint": "In your own words: what do you think Old Kai thinks about Ken?",
-      "modelAnswer": "昔（むかし）、ケンは「ワイキキの雷（いかずち）」という伝説（でんせつ）のサーファーだったと思（おも）っています。"
-     }
+        "questions": [
+          {
+            "id": "q1",
+            "prompt": "ブレイクは、いつ勝負（しょうぶ）しようと言（い）いましたか。",
+            "hint": "When did Blake say the contest would be?",
+            "modelAnswer": "来週（らいしゅう）の日曜日（にちようび）です。"
+          },
+          {
+            "id": "q2",
+            "prompt": "もしケンが負（ま）けたら、どうしなければなりませんか。",
+            "hint": "If Ken loses, what does he have to do?",
+            "modelAnswer": "もう伝説（でんせつ）の話（はなし）をしてはいけません。"
+          },
+          {
+            "id": "q3",
+            "prompt": "ミナはどうしてパパの前（まえ）に立（た）ったと思（おも）いますか。",
+            "hint": "In your own words: why do you think Mina stepped in front of her dad?",
+            "modelAnswer": "パパを守（まも）りたかったからだと思（おも）います。"
+          }
+        ]
+      }
     ]
-   }
-  ]
- }
+  }
 ]
